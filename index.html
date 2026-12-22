@@ -1,32 +1,373 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-AR">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Las Tres Niñas Vida Activa - Leche, Batido y Latte con Proteína</title>
     <meta name="description"
-        content="Conocé la línea Vida Activa de Las Tres Niñas: leche, batido de chocolate y latte con proteína. 0% lactosa, 0% grasas, 0% azúcares añadidos y 9 aminoácidos esenciales.">
+        content="Leche, batido de chocolate y latte con proteína Vida Activa de Las Tres Niñas. 11g por porción, 0% lactosa, 0% azúcares añadidos y 9 aminoácidos esenciales.">
+    <link rel="canonical" href="https://lastresninasvidaactiva.com.ar/">
+    <meta name="theme-color" content="#002366">
 
     <!-- Open Graph: vista previa al compartir el link (WhatsApp, Instagram, etc.) -->
     <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Las Tres Niñas Vida Activa">
     <meta property="og:url" content="https://lastresninasvidaactiva.com.ar/">
     <meta property="og:title" content="Vida Activa - Leche, Batido y Latte con Proteína">
     <meta property="og:description"
         content="Ahora también en batido de chocolate y latte. 11g de proteína por porción, 0% lactosa, 0% grasas, 0% azúcares añadidos. Vivir activo es una actitud.">
-    <meta property="og:image" content="https://lastresninasvidaactiva.com.ar/assets/og-image.jpg?v=3">
+    <meta property="og:image" content="https://lastresninasvidaactiva.com.ar/assets/og-image.jpg?v=5">
+    <meta property="og:image:alt" content="Nuevos Batido y Latte con Proteína Vida Activa de Las Tres Niñas: + sabor, + proteína.">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:locale" content="es_AR">
     <meta name="twitter:card" content="summary_large_image">
 
     <!-- Preload: el hero y la fuente principal cargan antes (mejor primera impresión) -->
-    <link rel="preload" as="image" href="assets/hero-image-mobile.webp?v=3" media="(orientation: portrait)">
-    <link rel="preload" as="image" href="assets/hero-image-desktop.webp?v=3" media="(orientation: landscape)">
+    <link rel="preload" as="image" href="assets/hero-image-mobile.webp?v=5" media="(orientation: portrait)">
+    <link rel="preload" as="image" href="assets/hero-image-desktop.webp?v=5" media="(orientation: landscape)">
     <link rel="preload" as="font" href="assets/fonts/EvelethSlantW01-Bold.woff" type="font/woff" crossorigin>
 
-    <link rel="stylesheet" href="styles.css?v=18">
+    <link rel="stylesheet" href="styles.css?v=20">
+
+    <!-- Datos estructurados (schema.org): marca, productos y recetas para Google y las IA -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://lastresninasvidaactiva.com.ar/#marca",
+      "name": "Las Tres Niñas",
+      "url": "https://lastresninasvidaactiva.com.ar/",
+      "logo": "https://lastresninasvidaactiva.com.ar/assets/logo.webp",
+      "sameAs": [
+        "https://www.instagram.com/lastresninasok/"
+      ],
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Adecoagro",
+        "url": "https://www.adecoagro.com"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://lastresninasvidaactiva.com.ar/#sitio",
+      "url": "https://lastresninasvidaactiva.com.ar/",
+      "name": "Las Tres Niñas Vida Activa",
+      "inLanguage": "es-AR",
+      "publisher": {
+        "@id": "https://lastresninasvidaactiva.com.ar/#marca"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://lastresninasvidaactiva.com.ar/#batido-chocolate-1l",
+      "name": "Vida Activa Batido con Proteína Chocolate 1L",
+      "brand": {
+        "@type": "Brand",
+        "name": "Las Tres Niñas"
+      },
+      "manufacturer": {
+        "@id": "https://lastresninasvidaactiva.com.ar/#marca"
+      },
+      "image": "https://lastresninasvidaactiva.com.ar/assets/pack-chocolate-1l.webp",
+      "size": "1 L",
+      "description": "Batido de chocolate con 54g de proteína por litro y 11g por porción de 200 ml. Leche UAT chocolatada descremada homogeneizada, con agregado de proteínas lácteas, fortificada con vitaminas A y D. Sin lactosa. Libre de gluten.",
+      "category": "Lácteos > Leches con proteína",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Proteína por litro",
+          "value": "54 g"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Proteína por porción (200 ml)",
+          "value": "11 g"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Libre de gluten",
+          "value": "Sí"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Lactosa",
+          "value": "0%"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Azúcares añadidos",
+          "value": "0%"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Aminoácidos esenciales",
+          "value": "9"
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://lastresninasvidaactiva.com.ar/#batido-chocolate-200",
+      "name": "Vida Activa Batido con Proteína Chocolate 200 ml",
+      "brand": {
+        "@type": "Brand",
+        "name": "Las Tres Niñas"
+      },
+      "manufacturer": {
+        "@id": "https://lastresninasvidaactiva.com.ar/#marca"
+      },
+      "image": "https://lastresninasvidaactiva.com.ar/assets/pack-chocolate-200.webp",
+      "size": "200 ml",
+      "description": "Batido de chocolate listo para tomar con 11g de proteína por envase. Leche UAT chocolatada descremada homogeneizada, con agregado de proteínas lácteas, fortificada con vitaminas A y D. Sin lactosa. Libre de gluten.",
+      "category": "Lácteos > Leches con proteína",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Proteína por envase (200 ml)",
+          "value": "11 g"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Libre de gluten",
+          "value": "Sí"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Lactosa",
+          "value": "0%"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Azúcares añadidos",
+          "value": "0%"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Aminoácidos esenciales",
+          "value": "9"
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://lastresninasvidaactiva.com.ar/#latte-vainilla-200",
+      "name": "Vida Activa Latte con Proteína Vainilla 200 ml",
+      "brand": {
+        "@type": "Brand",
+        "name": "Las Tres Niñas"
+      },
+      "manufacturer": {
+        "@id": "https://lastresninasvidaactiva.com.ar/#marca"
+      },
+      "image": "https://lastresninasvidaactiva.com.ar/assets/pack-latte-200.webp",
+      "size": "200 ml",
+      "description": "Latte sabor café y vainilla listo para tomar con 11g de proteína por envase. Leche saborizada descremada UAT homogeneizada, con agregado de proteínas lácteas, fortificada con vitaminas A y D, sin lactosa, con sabor a café y vainilla. Libre de gluten.",
+      "category": "Lácteos > Leches con proteína",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Proteína por envase (200 ml)",
+          "value": "11 g"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Libre de gluten",
+          "value": "Sí"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Lactosa",
+          "value": "0%"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Azúcares añadidos",
+          "value": "0%"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Aminoácidos esenciales",
+          "value": "9"
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://lastresninasvidaactiva.com.ar/#leche-1l",
+      "name": "Vida Activa Leche con Proteína 1L",
+      "brand": {
+        "@type": "Brand",
+        "name": "Las Tres Niñas"
+      },
+      "manufacturer": {
+        "@id": "https://lastresninasvidaactiva.com.ar/#marca"
+      },
+      "image": "https://lastresninasvidaactiva.com.ar/assets/pack-leche-1l.webp",
+      "size": "1 L",
+      "description": "Leche con 54g de proteína por litro y 11g por vaso de 200 ml, 0% grasas.",
+      "category": "Lácteos > Leches con proteína",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Proteína por litro",
+          "value": "54 g"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Proteína por porción (200 ml)",
+          "value": "11 g"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Grasas",
+          "value": "0%"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Lactosa",
+          "value": "0%"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Azúcares añadidos",
+          "value": "0%"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Aminoácidos esenciales",
+          "value": "9"
+        }
+      ]
+    },
+    {
+      "@type": "Recipe",
+      "@id": "https://lastresninasvidaactiva.com.ar/#receta-pancakes",
+      "name": "Pancakes Proteicos",
+      "image": "https://lastresninasvidaactiva.com.ar/assets/pancakes-closeup.webp",
+      "description": "Pancakes de avena, huevo y Leche Vida Activa con proteína.",
+      "author": {
+        "@id": "https://lastresninasvidaactiva.com.ar/#marca"
+      },
+      "totalTime": "PT10M",
+      "recipeYield": "1 porción",
+      "recipeCategory": "Desayuno y merienda",
+      "recipeCuisine": "Argentina",
+      "keywords": "proteína, Vida Activa, receta proteica, sin lactosa",
+      "recipeIngredient": [
+        "½ taza de Leche Vida Activa",
+        "½ taza de avena",
+        "1 huevo",
+        "½ cucharadita de polvo de hornear",
+        "Esencia de vainilla (opcional)",
+        "Frutas frescas (banana, frutillas, arándanos)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Colocá todos los ingredientes en una licuadora."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Procesá hasta lograr una mezcla homogénea."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Calentá una sartén con apenas unas gotas de aceite."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Volcá pequeñas porciones y cociná a fuego medio."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Dorá de ambos lados y serví con frutas."
+        }
+      ]
+    },
+    {
+      "@type": "Recipe",
+      "@id": "https://lastresninasvidaactiva.com.ar/#receta-licuado",
+      "name": "Licuado \"Power Start\"",
+      "image": "https://lastresninasvidaactiva.com.ar/assets/smoothie.webp",
+      "description": "Licuado de banana, avena y Leche Vida Activa con proteína, listo en 2 minutos.",
+      "author": {
+        "@id": "https://lastresninasvidaactiva.com.ar/#marca"
+      },
+      "totalTime": "PT2M",
+      "recipeYield": "1 vaso grande",
+      "recipeCategory": "Desayuno y merienda",
+      "recipeCuisine": "Argentina",
+      "keywords": "proteína, Vida Activa, receta proteica, sin lactosa",
+      "recipeIngredient": [
+        "1 vaso de Leche Vida Activa",
+        "1 banana",
+        "2 cucharadas de avena",
+        "1 cucharadita de miel o dátiles (opcional)",
+        "Hielo a gusto"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Colocá todos los ingredientes en la licuadora."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Licuá durante 30–60 segundos hasta obtener una textura cremosa."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Serví bien frío."
+        }
+      ]
+    },
+    {
+      "@type": "Recipe",
+      "@id": "https://lastresninasvidaactiva.com.ar/#receta-iced-coffee",
+      "name": "Iced Coffee Proteico",
+      "image": "https://lastresninasvidaactiva.com.ar/assets/iced-coffee.webp",
+      "description": "Café frío con Leche Vida Activa con proteína, para el corte de la tarde.",
+      "author": {
+        "@id": "https://lastresninasvidaactiva.com.ar/#marca"
+      },
+      "totalTime": "PT2M",
+      "recipeYield": "1 vaso",
+      "recipeCategory": "Desayuno y merienda",
+      "recipeCuisine": "Argentina",
+      "keywords": "proteína, Vida Activa, receta proteica, sin lactosa",
+      "recipeIngredient": [
+        "1 café espresso o taza de café frío",
+        "½ vaso de Leche Vida Activa",
+        "Hielo a gusto",
+        "Endulzante opcional"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Llená un vaso con hielo."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Agregá el café frío."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Completá con Leche Vida Activa."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Mezclá suavemente y disfrutá."
+        }
+      ]
+    }
+  ]
+}
+    </script>
     <link rel="icon" href="assets/logo.webp?v=2" type="image/webp">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 </head>
 
 <body>
@@ -65,17 +406,31 @@
 
     <!-- SECCIÓN 1: HERO (Impacto) - Imagen KV completa + entrada animada -->
     <section class="hero-section">
-        <!-- KV vertical en celular (portrait), horizontal en compu (landscape) -->
-        <picture class="hero-picture">
-            <source srcset="assets/hero-image-mobile.webp?v=3" media="(orientation: portrait)">
-            <img src="assets/hero-image-desktop.webp?v=3"
-                alt="Vivir activo es una actitud. Nuevos Batido y Latte con proteína: la línea Vida Activa de Las Tres Niñas, Leche 1L, Batido de Chocolate 1L y 200 ml, y Latte Vainilla 200 ml."
-                class="hero-background" fetchpriority="high">
+        <h1 class="visually-hidden">Las Tres Niñas Vida Activa: leche, batido de chocolate y latte con proteína</h1>
+        <!-- Dos KVs que se alternan (ver HERO en script.js).
+             Vertical en celular (portrait), horizontal en compu (landscape) -->
+        <div class="hero-slides" id="hero-slides">
+        <picture class="hero-picture hero-slide is-active">
+            <source srcset="assets/hero-image-mobile.webp?v=5" media="(orientation: portrait)" width="1080" height="1920">
+            <img src="assets/hero-image-desktop.webp?v=5"
+                alt="Nuevos de Las Tres Niñas Vida Activa: + sabor, + proteína. Batido con Proteína Chocolate 1L (54g de proteína por litro) y 200 ml, y Latte con Proteína Vainilla 200 ml (11g de proteína por envase)."
+                class="hero-background" width="1920" height="1080" fetchpriority="high">
         </picture>
+        <picture class="hero-picture hero-slide" aria-hidden="true">
+            <source srcset="assets/hero-actitud-mobile.webp?v=1" media="(orientation: portrait)" width="900" height="1600">
+            <img src="assets/hero-actitud-desktop.webp?v=1"
+                alt="Vivir activo es una actitud. Leche con Proteína Las Tres Niñas Vida Activa, 54g de proteína por litro."
+                class="hero-background" width="1600" height="900" fetchpriority="low" decoding="async">
+        </picture>
+        </div>
         <!-- Cortina azul que se desvanece revelando el KV al cargar -->
         <div class="hero-reveal"></div>
         <!-- Destello que recorre el KV cada tanto -->
         <div class="hero-shine"></div>
+        <div class="hero-dots" id="hero-dots" role="group" aria-label="Elegir imagen principal">
+            <button type="button" class="hero-dot is-active" aria-label="Ver los nuevos productos" aria-pressed="true"></button>
+            <button type="button" class="hero-dot" aria-label="Ver Leche con Proteína" aria-pressed="false"></button>
+        </div>
         <!-- Flecha que invita a scrollear (desaparece al primer scroll) -->
         <div class="hero-scroll-cue" id="hero-scroll-cue" aria-hidden="true">
             <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2.5"
@@ -101,7 +456,7 @@
                     <span class="fx-bit" style="--x:80%; --y:10%; --d:.45s; --t:4.2s"><span class="fx-drop" style="--s:11px"></span></span>
                     <span class="fx-bit" style="--x:86%; --y:42%; --d:.55s; --t:3.9s"><span class="fx-drop" style="--s:20px"></span></span>
                     <span class="fx-bit" style="--x:6%; --y:52%; --d:.65s; --t:4.6s"><span class="fx-drop" style="--s:9px"></span></span>
-                    <img src="assets/pack-chocolate-1l.webp" alt="Vida Activa Batido con Proteína Chocolate 1L"
+                    <img src="assets/pack-chocolate-1l.webp" alt="Las Tres Niñas Vida Activa Batido con Proteína Chocolate 1L"
                         class="product-card-pack" width="361" height="1100" loading="lazy">
                 </div>
                 <div class="product-card-info">
@@ -124,7 +479,7 @@
                     <span class="fx-bit" style="--x:78%; --y:8%; --d:.45s; --t:3.7s; --r:30deg"><svg class="fx-bean" style="--s:26px"><use href="#fx-bean" /></svg></span>
                     <span class="fx-bit" style="--x:82%; --y:46%; --d:.55s; --t:4.5s; --r:-60deg"><svg class="fx-bean" style="--s:38px"><use href="#fx-bean" /></svg></span>
                     <span class="fx-bit" style="--x:4%; --y:56%; --d:.65s; --t:3.9s; --r:15deg"><svg class="fx-bean" style="--s:22px"><use href="#fx-bean" /></svg></span>
-                    <img src="assets/pack-latte-200.webp" alt="Vida Activa Latte con Proteína sabor Vainilla 200 ml"
+                    <img src="assets/pack-latte-200.webp" alt="Las Tres Niñas Vida Activa Latte con Proteína Vainilla 200 ml"
                         class="product-card-pack is-small" width="316" height="760" loading="lazy">
                 </div>
                 <div class="product-card-info">
@@ -143,7 +498,7 @@
                     <span class="fx-bit" style="--x:10%; --y:18%; --d:.35s; --t:3.8s"><span class="fx-drop" style="--s:14px"></span></span>
                     <span class="fx-bit" style="--x:82%; --y:12%; --d:.45s; --t:4.4s"><span class="fx-drop" style="--s:10px"></span></span>
                     <span class="fx-bit" style="--x:84%; --y:44%; --d:.55s; --t:3.6s"><span class="fx-drop" style="--s:18px"></span></span>
-                    <img src="assets/pack-leche-1l.webp" alt="Vida Activa Leche con Proteína 1L"
+                    <img src="assets/pack-leche-1l.webp" alt="Las Tres Niñas Vida Activa Leche con Proteína 1L"
                         class="product-card-pack" width="361" height="1100" loading="lazy">
                 </div>
                 <div class="product-card-info">
@@ -166,6 +521,7 @@
     <!-- SECCIÓN 3: BENEFICIOS (Racional) - con selector de producto -->
     <section class="benefits-section" id="beneficios">
         <div class="container">
+            <h2 class="visually-hidden">Beneficios de Vida Activa: proteína, 0% lactosa, 0% azúcares añadidos</h2>
             <div class="product-picker" role="tablist" aria-label="Elegí un producto">
                 <button type="button" class="picker-btn active" role="tab" aria-selected="true" data-product="leche">Leche 1L</button>
                 <button type="button" class="picker-btn" role="tab" aria-selected="false" data-product="chocolate-1l">Batido 1L</button>
@@ -173,227 +529,126 @@
                 <button type="button" class="picker-btn" role="tab" aria-selected="false" data-product="latte">Latte 200ml</button>
             </div>
 
-            <div class="benefits-layout">
-                <!-- Beneficios Izquierda -->
-                <div class="benefits-column benefits-left">
-                    <div class="benefit-item" data-position="left-top" tabindex="0" role="button" aria-label="Proteína. Tocá para ver más.">
-                        <div class="benefit-inner">
-                            <div class="benefit-face benefit-front">
-                                <div class="benefit-icon"><img src="assets/icon-muscle.webp?v=2" alt="Proteína"
-                                        class="benefit-icon-img" loading="lazy"></div>
-                                <h3><span class="odometer" id="benefit-protein" data-odometer="54">54</span>g Proteína</h3>
-                                <span class="flip-hint" aria-hidden="true">↻</span>
-                            </div>
-                            <div class="benefit-face benefit-back">
-                                <p id="benefit-protein-note">54g por litro. Mantenimiento muscular y saciedad.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="benefit-item" data-position="left-middle" tabindex="0" role="button" aria-label="0% Lactosa. Tocá para ver más.">
-                        <div class="benefit-inner">
-                            <div class="benefit-face benefit-front">
-                                <div class="benefit-icon"><img src="assets/icon-lactosa.webp?v=2" alt="Sin Lactosa"
-                                        class="benefit-icon-img" loading="lazy"></div>
-                                <h3>0% Lactosa</h3>
-                                <span class="flip-hint" aria-hidden="true">↻</span>
-                            </div>
-                            <div class="benefit-face benefit-back">
-                                <p>Fácil digestión.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="benefit-item" data-position="left-bottom" tabindex="0" role="button" aria-label="0% Grasas. Tocá para ver más.">
-                        <div class="benefit-inner">
-                            <div class="benefit-face benefit-front">
-                                <div class="benefit-icon"><img src="assets/icon-grasas.webp?v=2" alt="Sin Grasas"
-                                        class="benefit-icon-img" loading="lazy"></div>
-                                <h3>0% Grasas</h3>
-                                <span class="flip-hint" aria-hidden="true">↻</span>
-                            </div>
-                            <div class="benefit-face benefit-back">
-                                <p>Ligero para tu cuerpo.</p>
-                            </div>
-                        </div>
-                    </div>
+            <div class="benefits-panel">
+                <!-- Pack del producto elegido -->
+                <div class="benefits-pack" id="benefits-pack-wrap">
+                    <img src="assets/pack-leche-1l.webp" alt="Las Tres Niñas Vida Activa Leche con Proteína 1L"
+                        class="product-center-img" id="benefits-pack" loading="lazy">
                 </div>
 
-                <!-- Producto Central con Flechas -->
-                <div class="benefits-center" data-parallax="0.12">
-                    <div class="product-wrapper">
-                        <!-- Flechas izquierda -->
-                        <svg class="arrow arrow-left-top" viewBox="0 0 100 50" preserveAspectRatio="none">
-                            <path d="M100,25 Q50,25 10,10" stroke="#002366" stroke-width="2" fill="none"
-                                marker-end="url(#arrowhead)" />
-                        </svg>
-                        <svg class="arrow arrow-left-middle" viewBox="0 0 100 20" preserveAspectRatio="none">
-                            <path d="M100,10 L10,10" stroke="#002366" stroke-width="2" fill="none"
-                                marker-end="url(#arrowhead)" />
-                        </svg>
-                        <svg class="arrow arrow-left-bottom" viewBox="0 0 100 50" preserveAspectRatio="none">
-                            <path d="M100,25 Q50,25 10,40" stroke="#002366" stroke-width="2" fill="none"
-                                marker-end="url(#arrowhead)" />
-                        </svg>
-
-                        <!-- Flechas derecha -->
-                        <svg class="arrow arrow-right-top" viewBox="0 0 100 50" preserveAspectRatio="none">
-                            <path d="M0,25 Q50,25 90,10" stroke="#002366" stroke-width="2" fill="none"
-                                marker-end="url(#arrowhead)" />
-                        </svg>
-                        <svg class="arrow arrow-right-bottom" viewBox="0 0 100 50" preserveAspectRatio="none">
-                            <path d="M0,25 Q50,25 90,40" stroke="#002366" stroke-width="2" fill="none"
-                                marker-end="url(#arrowhead)" />
-                        </svg>
-
-                        <!-- Definición de flechas -->
-                        <svg style="position: absolute; width: 0; height: 0;">
-                            <defs>
-                                <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5"
-                                    orient="auto">
-                                    <polygon points="0 0, 10 3.5, 0 7" fill="#002366" />
-                                </marker>
-                                <marker id="arrowhead-right" markerWidth="10" markerHeight="7" refX="1" refY="3.5"
-                                    orient="auto">
-                                    <polygon points="10 0, 0 3.5, 10 7" fill="#002366" />
-                                </marker>
-                            </defs>
-                        </svg>
-
-                        <!-- Pack que se da vuelta y muestra la tabla nutricional -->
-                        <div class="product-flip" id="product-flip" role="button" tabindex="0"
-                            aria-label="Pack Vida Activa. Tocá para ver la información nutricional.">
-                            <div class="product-face product-front">
-                                <img src="assets/pack-leche-1l.webp" alt="Vida Activa Leche con Proteína 1L"
-                                    class="product-center-img" id="benefits-pack" loading="lazy">
-                                <span class="product-flip-hint" aria-hidden="true">↻ Info nutricional</span>
-                            </div>
-                            <div class="product-face product-back">
-                                <!-- Una tabla por producto (data-nutrition). Si un producto
-                                     todavía no tiene tabla, se muestra el aviso de abajo. -->
-                                <div class="nutrition" data-nutrition="leche">
-                                    <h4 class="nutrition-title">Información Nutricional</h4>
-                                    <p class="nutrition-portion">Porción 200 ml (1 vaso)</p>
-                                    <table class="nutrition-table">
-                                        <thead>
-                                            <tr>
-                                                <th></th>
-                                                <th>100 ml</th>
-                                                <th>Porción</th>
-                                                <th>%VD*</th>
-                                            </tr>
-                                        </thead>
-                                        <tbody>
-                                            <tr><td>Valor energético</td><td>41 kcal</td><td>82 kcal</td><td>4</td></tr>
-                                            <tr><td>Carbohidratos</td><td>4,8 g</td><td>9,6 g</td><td>3</td></tr>
-                                            <tr class="sub"><td>Azúcares totales</td><td>4,8 g</td><td>9,6 g</td><td>—</td></tr>
-                                            <tr class="sub"><td>Azúcares añadidos</td><td>0,0 g</td><td>0,0 g</td><td>—</td></tr>
-                                            <tr><td>Proteínas</td><td>5,4 g</td><td>11 g</td><td>15</td></tr>
-                                            <tr><td>Grasas totales</td><td>0,0 g</td><td>0,0 g</td><td>0</td></tr>
-                                            <tr class="sub"><td>Grasas saturadas</td><td>0,0 g</td><td>0,0 g</td><td>0</td></tr>
-                                            <tr class="sub"><td>Grasas trans</td><td>0 g</td><td>0 g</td><td>—</td></tr>
-                                            <tr><td>Fibra alimentaria</td><td>0 g</td><td>0 g</td><td>0</td></tr>
-                                            <tr><td>Sodio</td><td>45 mg</td><td>90 mg</td><td>4</td></tr>
-                                            <tr><td>Calcio</td><td>150 mg</td><td>300 mg</td><td>30</td></tr>
-                                            <tr><td>Vitamina A</td><td>80 µg</td><td>160 µg</td><td>27</td></tr>
-                                            <tr><td>Vitamina D</td><td>1,0 µg</td><td>2,0 µg</td><td>40</td></tr>
-                                        </tbody>
-                                    </table>
-                                    <p class="nutrition-foot">*% Valores Diarios con base a una dieta de 2000 kcal.</p>
-                                </div>
-                                <div class="nutrition" data-nutrition="chocolate-1l chocolate-200" hidden>
-                                    <h4 class="nutrition-title">Información Nutricional</h4>
-                                    <p class="nutrition-portion">Porción 200 ml</p>
-                                    <table class="nutrition-table">
-                                        <thead>
-                                            <tr>
-                                                <th></th>
-                                                <th>100 ml</th>
-                                                <th>Porción</th>
-                                                <th>%VD*</th>
-                                            </tr>
-                                        </thead>
-                                        <tbody>
-                                            <tr><td>Valor energético</td><td>48 kcal</td><td>97 kcal</td><td>5</td></tr>
-                                            <tr><td>Carbohidratos</td><td>6,2 g</td><td>12 g</td><td>4</td></tr>
-                                            <tr class="sub"><td>Azúcares totales</td><td>6,2 g</td><td>12 g</td><td>—</td></tr>
-                                            <tr class="sub"><td>Azúcares añadidos</td><td>0,0 g</td><td>0,0 g</td><td>—</td></tr>
-                                            <tr><td>Proteínas</td><td>5,4 g</td><td>11 g</td><td>15</td></tr>
-                                            <tr><td>Grasas totales</td><td>0,2 g</td><td>0,4 g</td><td>0</td></tr>
-                                            <tr class="sub"><td>Grasas saturadas</td><td>0,1 g</td><td>0,2 g</td><td>0</td></tr>
-                                            <tr class="sub"><td>Grasas trans</td><td>0 g</td><td>0 g</td><td>—</td></tr>
-                                            <tr><td>Fibra alimentaria</td><td>0 g</td><td>0 g</td><td>0</td></tr>
-                                            <tr><td>Sodio</td><td>55 mg</td><td>101 mg</td><td>4</td></tr>
-                                            <tr><td>Calcio</td><td>113 mg</td><td>226 mg</td><td>22</td></tr>
-                                            <tr><td>Vitamina A</td><td>75 µg</td><td>150 µg</td><td>25</td></tr>
-                                            <tr><td>Vitamina D</td><td>0,75 µg</td><td>1,5 µg</td><td>30</td></tr>
-                                        </tbody>
-                                    </table>
-                                    <p class="nutrition-foot">*% Valores Diarios con base a una dieta de 2000 kcal.</p>
-                                </div>
-                                <div class="nutrition" data-nutrition="latte" hidden>
-                                    <h4 class="nutrition-title">Información Nutricional</h4>
-                                    <p class="nutrition-portion">Porción 200 ml (1 envase)</p>
-                                    <table class="nutrition-table">
-                                        <thead>
-                                            <tr>
-                                                <th></th>
-                                                <th>100 ml</th>
-                                                <th>Porción</th>
-                                                <th>%VD*</th>
-                                            </tr>
-                                        </thead>
-                                        <tbody>
-                                            <tr><td>Valor energético</td><td>45 kcal</td><td>90 kcal</td><td>5</td></tr>
-                                            <tr><td>Carbohidratos</td><td>6,1 g</td><td>12 g</td><td>4</td></tr>
-                                            <tr class="sub"><td>Azúcares totales</td><td>5,8 g</td><td>12 g</td><td>—</td></tr>
-                                            <tr class="sub"><td>Azúcares añadidos</td><td>0 g</td><td>0 g</td><td>—</td></tr>
-                                            <tr><td>Proteínas</td><td>5,4 g</td><td>11 g</td><td>15</td></tr>
-                                            <tr><td>Sodio</td><td>51 mg</td><td>102 mg</td><td>4</td></tr>
-                                            <tr><td>Calcio</td><td>113 mg</td><td>226 mg</td><td>22</td></tr>
-                                            <tr><td>Vitamina A</td><td>78 µg</td><td>156 µg</td><td>25</td></tr>
-                                            <tr><td>Vitamina D</td><td>0,8 µg</td><td>1,6 µg</td><td>30</td></tr>
-                                        </tbody>
-                                    </table>
-                                    <p class="nutrition-foot">No aporta cantidades significativas de grasas totales, grasas
-                                        saturadas, grasas trans y fibra alimentaria. *% Valores Diarios con base a una
-                                        dieta de 2000 kcal.</p>
-                                </div>
-                                <div class="nutrition nutrition-pending" hidden>
-                                    <h4 class="nutrition-title">Información Nutricional</h4>
-                                    <p class="nutrition-portion">Consultá la tabla nutricional completa en el envase.</p>
-                                </div>
-                            </div>
-                        </div>
+                <div class="benefits-info">
+                    <!-- Protagonista: los gramos de proteína -->
+                    <div class="protein-hero" id="protein-hero">
+                        <p class="protein-figure"><span class="protein-num" id="benefit-protein">54</span><span class="protein-unit">g</span></p>
+                        <p class="protein-label">de proteína <span id="benefit-protein-per">por litro</span></p>
+                        <p class="protein-note" id="benefit-protein-note">11g por porción de 200 ml</p>
                     </div>
+
+                    <ul class="claims-list">
+                        <li class="claim"><span class="claim-icon" aria-hidden="true">0%</span>Lactosa</li>
+                        <li class="claim"><span class="claim-icon" aria-hidden="true">0%</span>Azúcares añadidos</li>
+                        <li class="claim"><span class="claim-icon" aria-hidden="true">0%</span>Grasas</li>
+                        <li class="claim"><span class="claim-icon" aria-hidden="true">9</span>Aminoácidos esenciales</li>
+                    </ul>
+
+                    <button type="button" class="nutrition-toggle" id="nutrition-toggle" aria-expanded="false"
+                        aria-controls="nutrition-panel">Información nutricional <span class="nutrition-toggle-icon" aria-hidden="true">+</span></button>
                 </div>
+            </div>
 
-                <!-- Beneficios Derecha -->
-                <div class="benefits-column benefits-right">
-                    <div class="benefit-item" data-position="right-top" tabindex="0" role="button" aria-label="0% Azúcares añadidos. Tocá para ver más.">
-                        <div class="benefit-inner">
-                            <div class="benefit-face benefit-front">
-                                <div class="benefit-icon"><img src="assets/icon-azucares.webp?v=2" alt="Sin Azúcares añadidos"
-                                        class="benefit-icon-img" loading="lazy"></div>
-                                <h3>0% Azúcares añadidos</h3>
-                                <span class="flip-hint" aria-hidden="true">↻</span>
-                            </div>
-                            <div class="benefit-face benefit-back">
-                                <p>Sin azúcares agregados.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="benefit-item" data-position="right-bottom" tabindex="0" role="button" aria-label="9 Aminoácidos. Tocá para ver más.">
-                        <div class="benefit-inner">
-                            <div class="benefit-face benefit-front">
-                                <div class="benefit-icon"><img src="assets/icon-dna.webp?v=2" alt="Aminoácidos"
-                                        class="benefit-icon-img" loading="lazy"></div>
-                                <h3>9 Aminoácidos</h3>
-                                <span class="flip-hint" aria-hidden="true">↻</span>
-                            </div>
-                            <div class="benefit-face benefit-back">
-                                <p>Nutrición completa garantizada.</p>
-                            </div>
-                        </div>
-                    </div>
+            <!-- Tabla nutricional desplegable (una por producto, data-nutrition) -->
+            <div class="nutrition-panel" id="nutrition-panel" hidden>
+                <div class="nutrition" data-nutrition="leche">
+                    <h4 class="nutrition-title">Información Nutricional</h4>
+                    <p class="nutrition-portion">Porción 200 ml (1 vaso)</p>
+                    <table class="nutrition-table">
+                        <thead>
+                            <tr>
+                                <th></th>
+                                <th>100 ml</th>
+                                <th>Porción</th>
+                                <th>%VD*</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Valor energético</td><td>41 kcal</td><td>82 kcal</td><td>4</td></tr>
+                            <tr><td>Carbohidratos</td><td>4,8 g</td><td>9,6 g</td><td>3</td></tr>
+                            <tr class="sub"><td>Azúcares totales</td><td>4,8 g</td><td>9,6 g</td><td>—</td></tr>
+                            <tr class="sub"><td>Azúcares añadidos</td><td>0,0 g</td><td>0,0 g</td><td>—</td></tr>
+                            <tr><td>Proteínas</td><td>5,4 g</td><td>11 g</td><td>15</td></tr>
+                            <tr><td>Grasas totales</td><td>0,0 g</td><td>0,0 g</td><td>0</td></tr>
+                            <tr class="sub"><td>Grasas saturadas</td><td>0,0 g</td><td>0,0 g</td><td>0</td></tr>
+                            <tr class="sub"><td>Grasas trans</td><td>0 g</td><td>0 g</td><td>—</td></tr>
+                            <tr><td>Fibra alimentaria</td><td>0 g</td><td>0 g</td><td>0</td></tr>
+                            <tr><td>Sodio</td><td>45 mg</td><td>90 mg</td><td>4</td></tr>
+                            <tr><td>Calcio</td><td>150 mg</td><td>300 mg</td><td>30</td></tr>
+                            <tr><td>Vitamina A</td><td>80 µg</td><td>160 µg</td><td>27</td></tr>
+                            <tr><td>Vitamina D</td><td>1,0 µg</td><td>2,0 µg</td><td>40</td></tr>
+                        </tbody>
+                    </table>
+                    <p class="nutrition-foot">*% Valores Diarios con base a una dieta de 2000 kcal.</p>
+                </div>
+                <div class="nutrition" data-nutrition="chocolate-1l chocolate-200" hidden>
+                    <h4 class="nutrition-title">Información Nutricional</h4>
+                    <p class="nutrition-portion">Porción 200 ml</p>
+                    <table class="nutrition-table">
+                        <thead>
+                            <tr>
+                                <th></th>
+                                <th>100 ml</th>
+                                <th>Porción</th>
+                                <th>%VD*</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Valor energético</td><td>48 kcal</td><td>97 kcal</td><td>5</td></tr>
+                            <tr><td>Carbohidratos</td><td>6,2 g</td><td>12 g</td><td>4</td></tr>
+                            <tr class="sub"><td>Azúcares totales</td><td>6,2 g</td><td>12 g</td><td>—</td></tr>
+                            <tr class="sub"><td>Azúcares añadidos</td><td>0,0 g</td><td>0,0 g</td><td>—</td></tr>
+                            <tr><td>Proteínas</td><td>5,4 g</td><td>11 g</td><td>15</td></tr>
+                            <tr><td>Grasas totales</td><td>0,2 g</td><td>0,4 g</td><td>0</td></tr>
+                            <tr class="sub"><td>Grasas saturadas</td><td>0,1 g</td><td>0,2 g</td><td>0</td></tr>
+                            <tr class="sub"><td>Grasas trans</td><td>0 g</td><td>0 g</td><td>—</td></tr>
+                            <tr><td>Fibra alimentaria</td><td>0 g</td><td>0 g</td><td>0</td></tr>
+                            <tr><td>Sodio</td><td>55 mg</td><td>101 mg</td><td>4</td></tr>
+                            <tr><td>Calcio</td><td>113 mg</td><td>226 mg</td><td>22</td></tr>
+                            <tr><td>Vitamina A</td><td>75 µg</td><td>150 µg</td><td>25</td></tr>
+                            <tr><td>Vitamina D</td><td>0,75 µg</td><td>1,5 µg</td><td>30</td></tr>
+                        </tbody>
+                    </table>
+                    <p class="nutrition-foot">*% Valores Diarios con base a una dieta de 2000 kcal.</p>
+                </div>
+                <div class="nutrition" data-nutrition="latte" hidden>
+                    <h4 class="nutrition-title">Información Nutricional</h4>
+                    <p class="nutrition-portion">Porción 200 ml (1 envase)</p>
+                    <table class="nutrition-table">
+                        <thead>
+                            <tr>
+                                <th></th>
+                                <th>100 ml</th>
+                                <th>Porción</th>
+                                <th>%VD*</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Valor energético</td><td>45 kcal</td><td>90 kcal</td><td>5</td></tr>
+                            <tr><td>Carbohidratos</td><td>6,1 g</td><td>12 g</td><td>4</td></tr>
+                            <tr class="sub"><td>Azúcares totales</td><td>5,8 g</td><td>12 g</td><td>—</td></tr>
+                            <tr class="sub"><td>Azúcares añadidos</td><td>0 g</td><td>0 g</td><td>—</td></tr>
+                            <tr><td>Proteínas</td><td>5,4 g</td><td>11 g</td><td>15</td></tr>
+                            <tr><td>Sodio</td><td>51 mg</td><td>102 mg</td><td>4</td></tr>
+                            <tr><td>Calcio</td><td>113 mg</td><td>226 mg</td><td>22</td></tr>
+                            <tr><td>Vitamina A</td><td>78 µg</td><td>156 µg</td><td>25</td></tr>
+                            <tr><td>Vitamina D</td><td>0,8 µg</td><td>1,6 µg</td><td>30</td></tr>
+                        </tbody>
+                    </table>
+                    <p class="nutrition-foot">No aporta cantidades significativas de grasas totales, grasas
+                        saturadas, grasas trans y fibra alimentaria. *% Valores Diarios con base a una
+                        dieta de 2000 kcal.</p>
+                </div>
+                <div class="nutrition nutrition-pending" hidden>
+                    <h4 class="nutrition-title">Información Nutricional</h4>
+                    <p class="nutrition-portion">Consultá la tabla nutricional completa en el envase.</p>
                 </div>
             </div>
         </div>
@@ -405,7 +660,7 @@
             <h2 class="section-title">Uno para cada momento</h2>
             <ol class="moments-list">
                 <li class="moment fade-in-up stagger-1">
-                    <img src="assets/pack-leche-1l.webp" alt="Leche con Proteína 1L" class="moment-pack" loading="lazy">
+                    <img src="assets/pack-leche-1l.webp" alt="Vida Activa Leche con Proteína 1L para el desayuno" class="moment-pack" loading="lazy">
                     <div class="moment-text">
                         <span class="moment-time">Desayuno</span>
                         <h3>Leche con Proteína</h3>
@@ -413,7 +668,7 @@
                     </div>
                 </li>
                 <li class="moment fade-in-up stagger-2">
-                    <img src="assets/pack-latte-200.webp" alt="Latte Vainilla 200 ml" class="moment-pack is-small" loading="lazy">
+                    <img src="assets/pack-latte-200.webp" alt="Vida Activa Latte con Proteína Vainilla 200 ml para la tarde" class="moment-pack is-small" loading="lazy">
                     <div class="moment-text">
                         <span class="moment-time">El corte de la tarde</span>
                         <h3>Latte Vainilla</h3>
@@ -421,42 +676,22 @@
                     </div>
                 </li>
                 <li class="moment fade-in-up stagger-3">
-                    <img src="assets/pack-chocolate-200.webp" alt="Batido de Chocolate 200 ml" class="moment-pack is-small" loading="lazy">
+                    <img src="assets/pack-chocolate-200.webp" alt="Vida Activa Batido con Proteína Chocolate 200 ml para el post-entreno" class="moment-pack is-small" loading="lazy">
                     <div class="moment-text">
                         <span class="moment-time">Post-entreno</span>
                         <h3>Batido 200 ml</h3>
-                        <p>En la mochila, bien frío. 11g de proteína en 200 ml.</p>
+                        <p>Batido de chocolate con 11g de proteína para tomar cuando quieras.</p>
                     </div>
                 </li>
                 <li class="moment fade-in-up stagger-4">
-                    <img src="assets/pack-chocolate-1l.webp" alt="Batido de Chocolate 1L" class="moment-pack" loading="lazy">
+                    <img src="assets/pack-chocolate-1l.webp" alt="Vida Activa Batido con Proteína Chocolate 1L para tener en casa" class="moment-pack" loading="lazy">
                     <div class="moment-text">
                         <span class="moment-time">En casa</span>
                         <h3>Batido 1L</h3>
-                        <p>En la heladera, para un vaso cuando quieras.</p>
+                        <p>En la heladera, para servirte un vaso en casa.</p>
                     </div>
                 </li>
             </ol>
-        </div>
-    </section>
-
-    <!-- SECCIÓN 5: MANIFIESTO (Empatía) - en texto real: dos preguntas y la respuesta -->
-    <section class="manifesto-section">
-        <div class="container">
-            <div class="manifesto-grid">
-                <div class="manifesto-block">
-                    <img src="assets/icon-2.webp?v=2" alt="" class="manifesto-icon-img" loading="lazy">
-                    <p class="manifesto-text">¿Quién dijo que las <strong>proteínas</strong> son solo para los que levantan pesas?</p>
-                </div>
-                <div class="manifesto-block">
-                    <img src="assets/icon-1.webp?v=2" alt="" class="manifesto-icon-img" loading="lazy">
-                    <p class="manifesto-text">¿O que el <strong>bienestar</strong> se mide en kilómetros corridos?</p>
-                </div>
-                <div class="manifesto-block manifesto-answer">
-                    <img src="assets/icon-3.webp?v=2" alt="" class="manifesto-icon-img" loading="lazy">
-                    <p class="manifesto-text"><strong class="manifesto-brand">Vida Activa</strong> porque creemos que <strong>estar bien</strong> es mucho más que eso.</p>
-                </div>
-            </div>
         </div>
     </section>
 
@@ -483,9 +718,10 @@
                     </div>
 
                     <div id="calc-result" class="result-box hidden">
-                        <p class="result-text">Tu cuerpo necesita aprox. <span id="protein-grams">0</span> gramos.</p>
-                        <p class="result-sub">Cada porción de Vida Activa (200 ml) te suma 11g: cerca del
-                            <span id="protein-share">0</span>% de lo que necesitás por día.</p>
+                        <p class="result-text">Tu cuerpo necesita aprox. <span id="protein-grams"></span> gramos.</p>
+                        <p class="result-sub">Con cada porción de Vida Activa (200 ml) sumás 11g: cerca del
+                            <span id="protein-share"></span>% de lo que necesitás por día.</p>
+                        <p class="result-disclaimer">Cálculo orientativo. Para un plan a tu medida, consultá con un profesional de la salud.</p>
                     </div>
                 </form>
             </div>
@@ -499,7 +735,7 @@
             <div class="recipes-grid">
                 <!-- Recipe 1: Pancakes -->
                 <div class="recipe-card" data-recipe="pancakes">
-                    <div class="recipe-image" style="background-image: url('assets/pancakes-closeup.webp?v=2');"></div>
+                    <img class="recipe-image" src="assets/pancakes-closeup.webp?v=2" alt="Pancakes proteicos de avena con frutas, hechos con Leche Vida Activa" loading="lazy">
                     <div class="recipe-content">
                         <span class="recipe-product">Con Leche Vida Activa</span>
                         <h3>Pancakes Proteicos</h3>
@@ -540,7 +776,7 @@
 
                 <!-- Recipe 2: Smoothie -->
                 <div class="recipe-card" data-recipe="smoothie">
-                    <div class="recipe-image" style="background-image: url('assets/smoothie.webp?v=2');"></div>
+                    <img class="recipe-image" src="assets/smoothie.webp?v=2" alt="Licuado de banana y avena hecho con Leche Vida Activa" loading="lazy">
                     <div class="recipe-content">
                         <span class="recipe-product">Con Leche Vida Activa</span>
                         <h3>Licuado "Power Start"</h3>
@@ -578,7 +814,7 @@
 
                 <!-- Recipe 3: Iced Coffee -->
                 <div class="recipe-card" data-recipe="iced-coffee">
-                    <div class="recipe-image" style="background-image: url('assets/iced-coffee.webp?v=2');"></div>
+                    <img class="recipe-image" src="assets/iced-coffee.webp?v=2" alt="Iced coffee proteico con Leche Vida Activa" loading="lazy">
                     <div class="recipe-content">
                         <span class="recipe-product">Con Leche Vida Activa</span>
                         <h3>Iced Coffee Proteico</h3>
@@ -641,7 +877,7 @@
         </div>
     </footer>
 
-    <script src="script.js?v=18"></script>
+    <script src="script.js?v=19"></script>
 </body>
 
 </html>
